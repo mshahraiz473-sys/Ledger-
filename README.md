@@ -1,20 +1,17 @@
-# Ledger Android Project
+# Ledger Android Starter
 
-This repository is configured to build the Ledger debug APK with GitHub Actions.
+Kotlin + Jetpack Compose personal khata starter.
 
-## Build APK on GitHub
-1. Upload the contents of this ZIP to the root of a new GitHub repository.
-2. Make sure the default branch is named `main`.
-3. Open the **Actions** tab.
-4. Select **Build Ledger APK** and run it, or wait for the build after pushing to `main`.
-5. Open the successful workflow run and download the **Ledger-APK** artifact.
+## Current working scope
+- Dark Navy + Electric Blue interface
+- Income and Expense entries
+- Balance, income and expense totals
+- Search and transaction history
+- Delete transaction
+- Offline local storage on the phone
 
-The APK is generated at `app/build/outputs/apk/debug/app-debug.apk`.
+## Build
+Run `gradle :app:assembleDebug` from the project root.
+APK: `app/build/outputs/apk/debug/app-debug.apk`
 
-## Build configuration
-- Java target: 17
-- Kotlin JVM target: 17
-- Gradle: 8.9
-- Android Gradle Plugin: 8.7.3
-
-This is a development/debug APK, not a signed Play Store release.
+This is the accurate first foundation, not yet the complete planned Ledger product. Person-wise Give/Receive ledgers, diary, attachments and voice notes, PDF/Excel export, login/cloud sync, backup/restore, and biometric security are not included yet and should be added and tested in later stages.
